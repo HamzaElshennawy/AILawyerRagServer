@@ -1,0 +1,9 @@
+*.zip
+*.ipynb
+*.pyc
+/results
+/models
+test_rag_gemini_api.py
+test_rag_ollama.py
+/__pycache__
+*.pkl

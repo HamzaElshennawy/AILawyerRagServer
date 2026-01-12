@@ -1,0 +1,31 @@
+{
+  "total_articles": 1732,
+  "with_real_numbers": 1732,
+  "documents": {
+    "Egyptian Civil Code": 1135,
+    "CBE Law": 116,
+    "State Property Law": 10,
+    "Labor Law": 164,
+    "Commercial Law": 307
+  },
+  "features": [
+    "🎯 QUERY ROUTING - Prevents semantic drift",
+    "OCR cleaning and normalization",
+    "Advanced article extraction",
+    "Real article number detection",
+    "Multilingual embeddings",
+    "BM25 keyword search",
+    "Query expansion",
+    "English→Arabic translation",
+    "Document-aware filtering",
+    "Small document boosting",
+    "Hybrid retrieval (40% semantic, 60% keyword)"
+  ],
+  "router_documents": [
+    "Egyptian Civil Code",
+    "Labor Law",
+    "Commercial Law",
+    "State Property Law",
+    "CBE Law"
+  ]
+}

@@ -1,0 +1,12 @@
+transformers
+torch
+sentence-transformers
+networkx
+langdetect
+matplotlib
+rank-bm25
+deep-translator
+ollama
+flask
+flask-cors
+google-generativeai
